@@ -1,0 +1,7 @@
+paddlepaddle
+paddleocr
+gradio==4.44.1
+huggingface-hub==0.23.5
+opencv-python
+pillow
+numpy
